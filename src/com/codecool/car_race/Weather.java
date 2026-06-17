@@ -6,6 +6,10 @@ public class Weather {
     private static int randomPercentage = 30;
     private boolean isRaining;
 
+    public boolean isRaining(){
+        return isRaining;
+    }
+
     public Weather(){
         randomize();
     }

@@ -13,7 +13,11 @@ public class Motorcycle extends Vehicle{
 
     @Override
     public void prepareForLap(Race race) {
-
+        if(race.isRaining()){
+            actualSpeed = (int) (NORMAL_SPEED*0.8);
+        }else {
+            actualSpeed = NORMAL_SPEED;
+        }
     }
 
     @Override

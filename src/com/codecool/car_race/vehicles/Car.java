@@ -1,6 +1,7 @@
 package com.codecool.car_race.vehicles;
 
 import com.codecool.car_race.Race;
+import com.codecool.car_race.Weather;
 import com.codecool.car_race.util.RandomHelper;
 
 public class Car extends Vehicle{
