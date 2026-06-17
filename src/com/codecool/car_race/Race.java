@@ -26,7 +26,10 @@ public class Race {
     public void simulateRace() {
         for(int i = 0; i < ROUNDS_OF_RACE; i++){
             weather.randomize();
-
+            for(Vehicle vehicle : vehicles){
+                vehicle.prepareForLap(this);
+                vehicle.moveForAnHour();
+            }
         }
     }
 
