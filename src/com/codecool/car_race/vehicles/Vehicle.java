@@ -19,11 +19,17 @@ public abstract class Vehicle {
             this.normalSpeed = normalSpeed;
     }
 
+    public String getName(){
+        return name;
+    }
+
     public String generateRandomName(){
         return RandomHelper.generateName();
     }
 
-
+    public int getDistanceTravelled(){
+        return distanceTravelled;
+    }
 
     protected abstract String generateName();
 

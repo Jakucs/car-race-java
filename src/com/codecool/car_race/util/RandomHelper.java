@@ -45,7 +45,7 @@ public class RandomHelper {
     public static String generateName() {
         Random random = new Random();
         String name = POSSIBLE_FIRSTNAMES[random.nextInt(0, POSSIBLE_FIRSTNAMES.length)]
-                + POSSIBLE_LASTNAMES[random.nextInt(0, POSSIBLE_LASTNAMES.length)];
+                + " " + POSSIBLE_LASTNAMES[random.nextInt(0, POSSIBLE_LASTNAMES.length)];
         return name;
     };
 

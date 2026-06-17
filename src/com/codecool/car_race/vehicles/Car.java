@@ -22,7 +22,8 @@ public class Car extends Vehicle{
 
     @Override
     public String generateName(){
-        return Integer.toString(RandomHelper.nextInt(1, 1001));
+
+        return RandomHelper.generateName();
     }
 
 }
