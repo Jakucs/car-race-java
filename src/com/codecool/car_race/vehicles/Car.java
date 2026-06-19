@@ -1,11 +1,26 @@
 package com.codecool.car_race.vehicles;
 
-import com.codecool.car_race.Race;
-import com.codecool.car_race.Weather;
 import com.codecool.car_race.util.RandomHelper;
 
 public class Car extends Vehicle{
-    private static int NORMAL_SPEED = 100;
+
+    private static int NORMAL_SPEED = RandomHelper.carRandomSpeed();
+
+    public Car(){
+        super(RandomHelper.generateName(), NORMAL_SPEED);
+    }
+
+    @Override
+    public void prepareForLap(){
+        if(RandomHelper.isYellowFlagActive()){
+            actualSpeed = NORMAL_SPEED*0.75;
+        }else{
+            actualSpeed = NORMAL_SPEED;
+        }
+    }
+
+
+/*    private static int NORMAL_SPEED = 100;
 
     public Car(){
         super(NORMAL_SPEED);
@@ -24,6 +39,6 @@ public class Car extends Vehicle{
     public String generateName(){
 
         return RandomHelper.generateName();
-    }
+    }*/
 
 }

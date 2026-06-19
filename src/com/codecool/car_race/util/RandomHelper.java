@@ -8,13 +8,26 @@ public class RandomHelper {
         return random.nextInt(upper, lower);
     }
 
-    public static boolean randomRaining(int percentage) {
+    public static boolean isYellowFlagActive(){
         Random random = new Random();
-        if(random.nextInt(1, 101) < percentage){
-            return true;
-        }
-        return false;
+        return random.nextInt(1, 101) < 6;
     }
+
+    public static int motorCycleSlowDownPercentage(){
+        Random random = new Random();
+        return random.nextInt(5, 50)/100;
+    }
+
+    public static boolean truckBrakeDownOrNo(){
+        Random random = new Random();
+        return random.nextInt(1, 21) > 1;
+    }
+
+    public static boolean weatherRandomize(int randomPercentage){
+        Random random = new Random();
+        return random.nextInt(1, 101)<randomPercentage;
+    }
+
 
     private static final String[] POSSIBLE_FIRSTNAMES = {
             "Epiphany",
@@ -53,4 +66,18 @@ public class RandomHelper {
         Random random = new Random();
         return random.nextInt(100) < chance;
     }
+
+    public static int carRandomSpeed() {
+        Random random = new Random();
+        return random.nextInt(80, 111);
+    }
 }
+
+
+/*    public static boolean randomRaining(int percentage) {
+        Random random = new Random();
+        if(random.nextInt(1, 101) < percentage){
+            return true;
+        }
+        return false;
+    }*/
